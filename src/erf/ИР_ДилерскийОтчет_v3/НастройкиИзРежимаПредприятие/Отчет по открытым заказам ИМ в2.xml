@@ -33,17 +33,6 @@
 			<field>ТекущаяДатаПоставки</field>
 		</item>
 		<item xsi:type="SelectedItemField">
-			<field>Номенклатура.[X-distribution chain status (Общие)].ПолноеНаименование</field>
-			<title>Статус позиции</title>
-		</item>
-		<item xsi:type="SelectedItemField">
-			<field>Номенклатура.[Substitution (Общие)]</field>
-			<title>Артикул замены</title>
-		</item>
-		<item xsi:type="SelectedItemField">
-			<field>ОстатокЗамены</field>
-		</item>
-		<item xsi:type="SelectedItemField">
 			<field>СуммаЗаказаноОстаток</field>
 			<title>Остаток заказа в руб. без НДС</title>
 		</item>
@@ -74,8 +63,8 @@
 			<userSettingID>90420332-2e8d-4bff-a252-9757dded06a1</userSettingID>
 		</dcscor:item>
 		<dcscor:item xsi:type="SettingsParameterValue">
-			<dcscor:parameter>СвойствоАртикулЗамены</dcscor:parameter>
-			<dcscor:value xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d4p1:ChartOfCharacteristicTypesRef.ДополнительныеРеквизитыИСведения">1db2444e-f276-11ec-813c-00155df02f01</dcscor:value>
+			<dcscor:parameter>СкладВходнойКонтроль</dcscor:parameter>
+			<dcscor:value xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config" xsi:type="d4p1:CatalogRef.Склады">17cb7462-fecc-11ec-8529-000c299c869b</dcscor:value>
 		</dcscor:item>
 	</dataParameters>
 	<order>
@@ -446,10 +435,10 @@
 			</v8:Value>
 		</v8:Property>
 		<v8:Property name="КлючВарианта">
-			<v8:Value xsi:type="xs:string">edf4bd87-3929-4249-aab3-681670a39724</v8:Value>
+			<v8:Value xsi:type="xs:string">ОтчетПоОткрытымЗаказамБезНастройки</v8:Value>
 		</v8:Property>
 		<v8:Property name="ВариантНаименование">
-			<v8:Value xsi:type="xs:string">Отчет по открытым заказам ИМ в2</v8:Value>
+			<v8:Value xsi:type="xs:string">Отчет по открытым заказам без настройки</v8:Value>
 		</v8:Property>
 		<v8:Property name="КлючПредопределенногоВарианта">
 			<v8:Value xsi:type="xs:string">ОтчетПоОткрытымЗаказамБезНастройки</v8:Value>

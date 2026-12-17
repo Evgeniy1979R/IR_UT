@@ -6,23 +6,23 @@
 				<xr:ClassId>e41aff26-25cf-4bb6-b6c1-3f478a75f374</xr:ClassId>
 				<xr:ObjectId>8f4f53ea-3d1d-4372-a5a6-8e03aa13ef0c</xr:ObjectId>
 			</xr:ContainedObject>
-			<xr:GeneratedType name="ExternalReportObject.ОтчетПоОткрытымЗаказам_в2" category="Object">
+			<xr:GeneratedType name="ExternalReportObject.ОтчетПоОткрытымЗаказам_в3" category="Object">
 				<xr:TypeId>38f474a2-9918-4ae3-9a79-b7793ce0c987</xr:TypeId>
 				<xr:ValueId>762255cb-114e-4457-b312-5778fcfebe1d</xr:ValueId>
 			</xr:GeneratedType>
 		</InternalInfo>
 		<Properties>
-			<Name>ОтчетПоОткрытымЗаказам_в2</Name>
+			<Name>ОтчетПоОткрытымЗаказам_в3</Name>
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Отчет по открытым заказам в2</v8:content>
+					<v8:content>Отчет по открытым заказам в3</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
 			<DefaultForm/>
 			<AuxiliaryForm/>
-			<MainDataCompositionSchema>ExternalReport.ОтчетПоОткрытымЗаказам_в2.Template.ОсновнаяСхемаКомпоновкиДанных</MainDataCompositionSchema>
+			<MainDataCompositionSchema>ExternalReport.ОтчетПоОткрытымЗаказам_в3.Template.ОсновнаяСхемаКомпоновкиДанных</MainDataCompositionSchema>
 			<DefaultSettingsForm/>
 			<AuxiliarySettingsForm/>
 			<DefaultVariantForm/>
